@@ -1,0 +1,6 @@
+CreateConVar("ttt2_lucky_invincibility_seconds", 1, {FCVAR_ARCHIVE, FCVAR_NOTIFY})
+CreateConVar("ttt2_lucky_speed_boost_during_invincibility", 0, {FCVAR_ARCHIVE, FCVAR_NOTIFY})
+CreateConVar("ttt2_lucky_damage_during_invincibility", 1, {FCVAR_ARCHIVE, FCVAR_NOTIFY})
+CreateConVar("ttt2_lucky_play_sound", 1, {FCVAR_ARCHIVE, FCVAR_NOTIFY})
+CreateConVar("ttt2_lucky_announce_lucky_moment", 0, {FCVAR_ARCHIVE, FCVAR_NOTIFY})
+CreateConVar("ttt2_lucky_hide_role", 0, {FCVAR_ARCHIVE, FCVAR_NOTIFY})
